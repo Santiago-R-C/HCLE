@@ -1,0 +1,122 @@
+:root {
+    --card-bg: #ffffff;
+    --accent: #4a90e2;
+    --muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    background: #f3f4f6;
+    color: #111
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 1.6rem
+}
+
+.controls-global {
+    margin-bottom: 12px
+}
+
+.controls-global button {
+    margin-right: 8px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: var(--accent);
+    color: white
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px
+}
+
+.track {
+    background: var(--card-bg);
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+.instrument-img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 6px;
+    border: 1px solid #e6e6e6;
+    padding: 8px
+}
+
+.track h2 {
+    margin: 10px 0 8px;
+    font-size: 1.1rem
+}
+
+.track-controls {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: center
+}
+
+.track-controls button {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff
+}
+
+.track-controls label {
+    font-size: 0.9rem;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 6px
+}
+
+.track-controls input[type="range"] {
+    width: 120px
+}
+
+.track.active {
+    outline: 3px solid rgba(74, 144, 226, 0.14)
+}
+
+.track.soloing {
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.12)
+}
+
+.notes {
+    margin-top: 14px;
+    color: #374151;
+    font-size: 0.95rem
+}
+
+@media (max-width:420px) {
+    .instrument-img {
+        height: 110px
+    }
+
+    .track-controls {
+        gap: 6px
+    }
+}

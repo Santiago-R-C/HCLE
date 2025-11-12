@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Identificador de Instrumentos</title>
+        <link rel="stylesheet" href="./styles.css">
+        <meta name="description" content="Interface para activar/desactivar pistas de instrumentos y así identificar cada uno.">
+        <style>
+            /* Small fallback inlined for very small viewports */
+            body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+        </style>
+</head>
+<body>
+        <main class="container">
+            <h1>Identificador de Instrumentos</h1>
+
+            <section class="controls-global">
+                <button id="playAll">Tocar tudo</button>
+                <button id="stopAll">Parar tudo</button>
+            </section>
+
+            <section class="grid" aria-label="Instrumentos">
+                <!-- Violino -->
+                <article class="track" data-track="violino">
+                    <img src="./Imaxes/violino.jpg" alt="violino" class="instrument-img">
+                    <h2>Violino</h2>
+                    <div class="track-controls">
+                        <button class="playToggle">Tocar</button>
+                        <label><input type="checkbox" class="mute"> Silenciar</label>
+                        <button class="somente">Somente</button>
+                        <label>Volume <input type="range" class="volume" min="0" max="1" step="0.01" value="1"></label>
+                    </div>
+                    <audio class="audio" src="./Sons/Niv7cordas.mp3" preload="auto"></audio>
+                </article>
+
+                <!-- violão -->
+                <article class="track" data-track="violao">
+                    <img src="./Imaxes/violao.jpg" alt="violao" class="instrument-img">
+                    <h2>Violão</h2>
+                    <div class="track-controls">
+                        <button class="playToggle">Tocar</button>
+                        <label><input type="checkbox" class="mute"> Silenciar</label>
+                        <button class="somente">Somente</button>
+                        <label>Volume <input type="range" class="volume" min="0" max="1" step="0.01" value="1"></label>
+                    </div>
+                    <audio class="audio" src="./Sons/Niv7guitarra.mp3" preload="auto"></audio>
+                </article>
+
+                <!-- Piano -->
+                <article class="track" data-track="piano">
+                    <img src="./Imaxes/piano.jpg" alt="Piano" class="instrument-img">
+                    <h2>Piano</h2>
+                    <div class="track-controls">
+                        <button class="playToggle">Tocar</button>
+                        <label><input type="checkbox" class="mute"> Silenciar</label>
+                        <button class="somente">Somente</button>
+                        <label>Volume <input type="range" class="volume" min="0" max="1" step="0.01" value="1"></label>
+                    </div>
+                    <audio class="audio" src="./Sons/Niv7piano.mp3" preload="auto"></audio>
+                </article>
+
+                <!-- Saxofone -->
+                <article class="track" data-track="saxofone">
+                    <img src="./Imaxes/saxofone.jpg" alt="saxofone" class="instrument-img">
+                    <h2>Saxofone</h2>
+                    <div class="track-controls">
+                        <button class="playToggle">Tocar</button>
+                        <label><input type="checkbox" class="mute"> Silenciar</label>
+                        <button class="somente">Somente</button>
+                        <label>Volume <input type="range" class="volume" min="0" max="1" step="0.01" value="1"></label>
+                    </div>
+                    <audio class="audio" src="./Sons/Niv7saxo.mp3" preload="auto"></audio>
+                </article>
+            </section>
+
+            <section class="notes">
+                <p>Use <strong>Somente</strong> para ouvir somente este instrumento (silencia os demais). Use <strong>Silenciar</strong> para desativar individualmente. Os botões Tocar/Parar controlam todas as pistas em conjunto.</p>
+            </section>
+        </main>
+
+        <script src="./app.js"></script>
+</body>
+</html>
